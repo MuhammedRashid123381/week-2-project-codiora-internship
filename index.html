@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Rashid | Frontend Developer</title>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVBAR
+  ================================================== -->
+  <nav id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-accent">M</span>Rashid
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"    class="nav-link active">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="bi bi-sun-fill"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================================================
+       HERO SECTION
+  ================================================== -->
+  <section id="home" class="hero">
+    <!-- Floating blob shapes -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="container hero-container">
+      <!-- Left: Text -->
+      <div class="hero-text" data-reveal>
+        <span class="hero-eyebrow">
+          <span class="dot"></span> Available for Internship
+        </span>
+        <h1 class="hero-heading">
+          Hi, I'm <span class="gradient-text">Muhammad<br />Rashid</span>
+        </h1>
+        <p class="hero-role">Frontend Developer</p>
+        <p class="hero-desc">
+          Passionate about crafting responsive, visually appealing web
+          applications with clean code and modern UI/UX principles.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="bi bi-grid-3x3-gap-fill"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="bi bi-envelope-fill"></i> Contact Me
+          </a>
+        </div>
+
+        <!-- Stat pills -->
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Year Exp.</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-num">7+</span>
+            <span class="stat-label">Skills</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Illustration -->
+      <div class="hero-illustration" data-reveal data-delay="200">
+        <div class="illus-card illus-card--main">
+          <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" class="dev-svg">
+            <!-- Monitor -->
+            <rect x="60" y="60" width="300" height="200" rx="16" fill="#1e1040" opacity=".95"/>
+            <rect x="75" y="75" width="270" height="170" rx="10" fill="#0d0825"/>
+            <!-- Code lines -->
+            <rect x="90" y="95" width="80" height="10" rx="5" fill="#9926f0" opacity=".8"/>
+            <rect x="90" y="115" width="120" height="8" rx="4" fill="#bb6ef5" opacity=".6"/>
+            <rect x="105" y="133" width="90" height="8" rx="4" fill="#7b2ff7" opacity=".5"/>
+            <rect x="105" y="151" width="110" height="8" rx="4" fill="#bb6ef5" opacity=".4"/>
+            <rect x="90" y="169" width="70" height="8" rx="4" fill="#9926f0" opacity=".7"/>
+            <rect x="90" y="187" width="130" height="8" rx="4" fill="#bb6ef5" opacity=".5"/>
+            <rect x="105" y="205" width="60" height="8" rx="4" fill="#7b2ff7" opacity=".6"/>
+            <!-- Right panel -->
+            <rect x="230" y="92" width="100" height="50" rx="8" fill="#9926f0" opacity=".2"/>
+            <rect x="240" y="100" width="60" height="6" rx="3" fill="#bb6ef5" opacity=".7"/>
+            <rect x="240" y="112" width="80" height="6" rx="3" fill="#bb6ef5" opacity=".4"/>
+            <rect x="240" y="124" width="50" height="6" rx="3" fill="#9926f0" opacity=".6"/>
+            <rect x="230" y="152" width="100" height="50" rx="8" fill="#7b2ff7" opacity=".15"/>
+            <rect x="240" y="160" width="70" height="6" rx="3" fill="#bb6ef5" opacity=".6"/>
+            <rect x="240" y="172" width="55" height="6" rx="3" fill="#bb6ef5" opacity=".4"/>
+            <rect x="240" y="184" width="80" height="6" rx="3" fill="#9926f0" opacity=".5"/>
+            <!-- Stand -->
+            <rect x="180" y="260" width="60" height="18" rx="4" fill="#1e1040"/>
+            <rect x="150" y="275" width="120" height="12" rx="6" fill="#1e1040"/>
+            <!-- Keyboard -->
+            <rect x="100" y="305" width="220" height="55" rx="10" fill="#1e1040" opacity=".85"/>
+            <rect x="115" y="316" width="190" height="8" rx="4" fill="#2d1d6e" opacity=".8"/>
+            <rect x="115" y="330" width="190" height="8" rx="4" fill="#2d1d6e" opacity=".8"/>
+            <rect x="115" y="344" width="140" height="8" rx="4" fill="#2d1d6e" opacity=".8"/>
+            <!-- Floating badge: HTML -->
+            <g class="float-badge badge-html">
+              <rect x="30" y="130" width="60" height="32" rx="10" fill="#fff" filter="url(#shadow)"/>
+              <text x="60" y="151" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e34c26">HTML</text>
+            </g>
+            <!-- Floating badge: CSS -->
+            <g class="float-badge badge-css">
+              <rect x="330" y="100" width="55" height="32" rx="10" fill="#fff" filter="url(#shadow)"/>
+              <text x="357" y="121" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#264de4">CSS</text>
+            </g>
+            <!-- Floating badge: JS -->
+            <g class="float-badge badge-js">
+              <rect x="340" y="270" width="50" height="32" rx="10" fill="#fff" filter="url(#shadow)"/>
+              <text x="365" y="291" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#f7df1e" stroke="#555" stroke-width=".3">JS</text>
+            </g>
+            <defs>
+              <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#9926f0" flood-opacity="0.18"/>
+              </filter>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- Floating accent rings -->
+        <div class="ring ring-lg"></div>
+        <div class="ring ring-sm"></div>
+      </div>
+    </div>
+
+    <!-- Wave separator -->
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,60 C360,120 1080,0 1440,60 L1440,100 L0,100 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ================================================
+       ABOUT SECTION
+  ================================================== -->
+  <section id="about" class="section about">
+    <div class="container about-container">
+
+      <!-- Left: Illustration card -->
+      <div class="about-visual" data-reveal>
+        <div class="about-card">
+          <svg viewBox="0 0 320 360" xmlns="http://www.w3.org/2000/svg" class="about-svg">
+            <!-- Background blob -->
+            <ellipse cx="160" cy="180" rx="130" ry="145" fill="url(#aboutGrad)" opacity=".12"/>
+            <!-- Body -->
+            <circle cx="160" cy="110" r="62" fill="url(#aboutGrad)"/>
+            <!-- Face -->
+            <circle cx="160" cy="110" r="54" fill="#f5dfc8"/>
+            <!-- Hair -->
+            <path d="M106,100 Q108,60 160,58 Q212,60 214,100 Q200,74 160,72 Q120,74 106,100Z" fill="#2c1a0e"/>
+            <!-- Collar / shirt -->
+            <path d="M95,200 Q100,170 130,165 L160,180 L190,165 Q220,170 225,200 Q210,215 160,218 Q110,215 95,200Z" fill="url(#shirtGrad)"/>
+            <!-- Eyes -->
+            <circle cx="143" cy="108" r="6" fill="#2c1a0e"/>
+            <circle cx="177" cy="108" r="6" fill="#2c1a0e"/>
+            <circle cx="145" cy="106" r="2" fill="#fff"/>
+            <circle cx="179" cy="106" r="2" fill="#fff"/>
+            <!-- Smile -->
+            <path d="M147,128 Q160,140 173,128" stroke="#b96a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Laptop in hands -->
+            <rect x="105" y="230" width="110" height="72" rx="8" fill="#1e1040"/>
+            <rect x="112" y="237" width="96" height="55" rx="5" fill="#0d0825"/>
+            <rect x="118" y="244" width="50" height="6" rx="3" fill="#9926f0" opacity=".8"/>
+            <rect x="118" y="256" width="70" height="5" rx="2" fill="#bb6ef5" opacity=".5"/>
+            <rect x="118" y="267" width="55" height="5" rx="2" fill="#7b2ff7" opacity=".6"/>
+            <rect x="118" y="278" width="65" height="5" rx="2" fill="#bb6ef5" opacity=".4"/>
+            <rect x="98" y="300" width="124" height="8" rx="4" fill="#1e1040"/>
+            <defs>
+              <linearGradient id="aboutGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#9926f0"/>
+                <stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient>
+              <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#9926f0"/>
+                <stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <!-- Info pill -->
+          <div class="about-info-pill">
+            <i class="bi bi-mortarboard-fill"></i>
+            <span>BSIT Student</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Text -->
+      <div class="about-text" data-reveal data-delay="150">
+        <span class="section-eyebrow">Who I Am</span>
+        <h2 class="section-title">Passionate About Building <span class="gradient-text">Great Experiences</span></h2>
+        <p class="about-desc">
+          I'm Muhammad Rashid, a BSIT student at Sindh Agriculture University, Tando Jam,
+          with over a year of hands-on frontend development experience. I thrive on building
+          clean, performant, and accessible web interfaces that users genuinely enjoy.
+        </p>
+        <p class="about-desc">
+          My interest spans modern CSS techniques, JavaScript interactivity, responsive layout
+          systems, and UI/UX design thinking. Every project I take on is an opportunity to push
+          the craft forward.
+        </p>
+
+        <div class="about-details">
+          <div class="detail-item">
+            <i class="bi bi-mortarboard-fill"></i>
+            <div>
+              <strong>Education</strong>
+              <span>BSIT - Sindh Agriculture University Tando Jam Sindh Pakistan</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="bi bi-briefcase-fill"></i>
+            <div>
+              <strong>Experience</strong>
+              <span>1+ Year Frontend Development</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Carrer Goals</strong>
+              <span>Become A Full-stack Developer</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="bi bi-heart-fill"></i>
+            <div>
+              <strong>Interests</strong>
+              <span>UI/UX Design, Modern Web Tech</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary">Let's Connect <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SKILLS SECTION
+  ================================================== -->
+  <section id="skills" class="section skills">
+    <!-- Wave top -->
+    <div class="skills-wave-top">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C480,90 960,-10 1440,40 L1440,0 L0,0 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Technical Skills</span></h2>
+        <p class="section-subtitle">
+          A curated set of technologies I use to design and develop modern web experiences.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-reveal data-delay="0">
+          <div class="skill-icon-wrap skill-html">
+            <i class="bi bi-filetype-html"></i>
+          </div>
+          <h3 class="skill-name">HTML5</h3>
+          <p class="skill-desc">Semantic markup, accessibility, SEO-friendly structure.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          <span class="skill-pct">92%</span>
+        </div>
+
+        <div class="skill-card" data-reveal data-delay="80">
+          <div class="skill-icon-wrap skill-css">
+            <i class="bi bi-filetype-css"></i>
+          </div>
+          <h3 class="skill-name">CSS3</h3>
+          <p class="skill-desc">Flexbox, Grid, animations, custom properties.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+
+        <div class="skill-card" data-reveal data-delay="160">
+          <div class="skill-icon-wrap skill-js">
+            <i class="bi bi-filetype-js"></i>
+          </div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">ES6+, DOM manipulation, async programming.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-card" data-reveal data-delay="240">
+          <div class="skill-icon-wrap skill-responsive">
+            <i class="bi bi-phone-fill"></i>
+          </div>
+          <h3 class="skill-name">Responsive Design</h3>
+          <p class="skill-desc">Mobile-first layouts, media queries, fluid grids.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+
+        <div class="skill-card" data-reveal data-delay="320">
+          <div class="skill-icon-wrap skill-git">
+            <i class="bi bi-git"></i>
+          </div>
+          <h3 class="skill-name">Git</h3>
+          <p class="skill-desc">Version control, branching strategies, commits.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <div class="skill-card" data-reveal data-delay="400">
+          <div class="skill-icon-wrap skill-github">
+            <i class="bi bi-github"></i>
+          </div>
+          <h3 class="skill-name">GitHub</h3>
+          <p class="skill-desc">Repository management, collaboration, GitHub Pages.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+
+        <div class="skill-card" data-reveal data-delay="480">
+          <div class="skill-icon-wrap skill-uiux">
+            <i class="bi bi-palette-fill"></i>
+          </div>
+          <h3 class="skill-name">UI/UX Design</h3>
+          <p class="skill-desc">Design thinking, wireframing, visual hierarchy.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Wave bottom -->
+    <div class="skills-wave-bottom">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C480,-10 960,90 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ================================================
+       PROJECTS SECTION
+  ================================================== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">
+          A selection of things I've built that showcase my frontend development skills.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Music Player -->
+        <div class="project-card" data-reveal data-delay="0">
+          <div class="project-thumb project-thumb--music">
+            <div class="project-thumb-inner">
+              <svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="160" rx="12" fill="#1e1040"/>
+                <!-- Player UI -->
+                <rect x="30" y="20" width="220" height="120" rx="10" fill="#0d0825"/>
+                <circle cx="140" cy="62" r="28" fill="url(#musicGrad)"/>
+                <circle cx="140" cy="62" r="16" fill="#0d0825"/>
+                <circle cx="140" cy="62" r="5" fill="#9926f0"/>
+                <!-- Controls -->
+                <circle cx="88" cy="62" r="14" fill="#1e1040"/>
+                <circle cx="192" cy="62" r="14" fill="#1e1040"/>
+                <polygon points="84,56 84,68 96,62" fill="#bb6ef5"/>
+                <polygon points="184,56 184,68 196,62" fill="#bb6ef5" transform="rotate(180,190,62)"/>
+                <!-- Progress -->
+                <rect x="40" y="105" width="200" height="5" rx="3" fill="#1e1040"/>
+                <rect x="40" y="105" width="120" height="5" rx="3" fill="url(#musicGrad)"/>
+                <circle cx="160" cy="107" r="6" fill="#fff"/>
+                <!-- Song title -->
+                <rect x="60" y="120" width="100" height="7" rx="3" fill="#bb6ef5" opacity=".5"/>
+                <rect x="80" y="132" width="60" height="5" rx="2" fill="#9926f0" opacity=".3"/>
+                <defs>
+                  <linearGradient id="musicGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#9926f0"/>
+                    <stop offset="100%" stop-color="#bb6ef5"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Rashid062-glitch/Music_player_app_proejct.git" class="btn btn-sm btn-white" target="_blank"><i class="bi bi-github"></i> Code</a>
+              <a href="https://rashid062-glitch.github.io/Music_player_app_proejct/" class="btn btn-sm btn-primary" target="_blank">Live <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Music Player App</h3>
+            <p class="project-desc">
+              A fully responsive music player featuring playback controls, progress bar,
+              and a sleek modern UI built with pure HTML, CSS, and JavaScript.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/Rashid062-glitch/Music_player_app_proejct.git" class="link-btn" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+              <a href="https://rashid062-glitch.github.io/Music_player_app_proejct/" class="link-btn link-btn--accent" target="_blank"><i class="bi bi-play-circle-fill"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Image Gallery -->
+        <div class="project-card" data-reveal data-delay="120">
+          <div class="project-thumb project-thumb--gallery">
+            <div class="project-thumb-inner">
+              <svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="160" rx="12" fill="#1e1040"/>
+                <!-- Grid of images -->
+                <rect x="20" y="15" width="74" height="60" rx="8" fill="url(#gal1)"/>
+                <rect x="103" y="15" width="74" height="60" rx="8" fill="url(#gal2)"/>
+                <rect x="186" y="15" width="74" height="60" rx="8" fill="url(#gal3)"/>
+                <rect x="20" y="85" width="74" height="60" rx="8" fill="url(#gal4)"/>
+                <rect x="103" y="85" width="74" height="60" rx="8" fill="url(#gal5)"/>
+                <rect x="186" y="85" width="74" height="60" rx="8" fill="url(#gal6)"/>
+                <!-- Mountain icons in each -->
+                <path d="M34,65 L57,38 L80,65Z" fill="rgba(255,255,255,.15)"/>
+                <path d="M117,65 L140,38 L163,65Z" fill="rgba(255,255,255,.15)"/>
+                <path d="M200,65 L223,38 L246,65Z" fill="rgba(255,255,255,.15)"/>
+                <path d="M34,135 L57,108 L80,135Z" fill="rgba(255,255,255,.15)"/>
+                <path d="M117,135 L140,108 L163,135Z" fill="rgba(255,255,255,.15)"/>
+                <path d="M200,135 L223,108 L246,135Z" fill="rgba(255,255,255,.15)"/>
+                <defs>
+                  <linearGradient id="gal1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9926f0"/><stop offset="100%" stop-color="#4a1a8e"/></linearGradient>
+                  <linearGradient id="gal2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7b2ff7"/><stop offset="100%" stop-color="#bb6ef5"/></linearGradient>
+                  <linearGradient id="gal3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bb6ef5"/><stop offset="100%" stop-color="#9926f0"/></linearGradient>
+                  <linearGradient id="gal4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4a1a8e"/><stop offset="100%" stop-color="#7b2ff7"/></linearGradient>
+                  <linearGradient id="gal5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9926f0"/><stop offset="100%" stop-color="#bb6ef5"/></linearGradient>
+                  <linearGradient id="gal6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7b2ff7"/><stop offset="100%" stop-color="#4a1a8e"/></linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Rashid062-glitch/Image_Gallery_project.git" class="btn btn-sm btn-white" target="_blank"><i class="bi bi-github"></i> Code</a>
+              <a href="https://rashid062-glitch.github.io/Image_Gallery_project/" class="btn btn-sm btn-primary" target="_blank">Live <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Image Gallery</h3>
+            <p class="project-desc">
+              A responsive image gallery with masonry-style layout, lightbox preview,
+              and smooth transition effects for an engaging browsing experience.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/Rashid062-glitch/Image_Gallery_project.git" class="link-btn" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+              <a href="https://rashid062-glitch.github.io/Image_Gallery_project/" class="link-btn link-btn--accent" target="_blank"><i class="bi bi-play-circle-fill"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Login Form -->
+        <div class="project-card" data-reveal data-delay="240">
+          <div class="project-thumb project-thumb--login">
+            <div class="project-thumb-inner">
+              <svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="160" rx="12" fill="#1e1040"/>
+                <!-- Form card -->
+                <rect x="55" y="12" width="170" height="136" rx="12" fill="#0d0825"/>
+                <!-- Title -->
+                <rect x="95" y="25" width="90" height="10" rx="5" fill="#9926f0" opacity=".8"/>
+                <!-- Avatar circle -->
+                <circle cx="140" cy="56" r="18" fill="#1e1040"/>
+                <circle cx="140" cy="52" r="8" fill="#bb6ef5" opacity=".5"/>
+                <ellipse cx="140" cy="68" rx="12" ry="7" fill="#bb6ef5" opacity=".3"/>
+                <!-- Input fields -->
+                <rect x="75" y="82" width="130" height="14" rx="7" fill="#1e1040"/>
+                <rect x="75" y="102" width="130" height="14" rx="7" fill="#1e1040"/>
+                <!-- Input icons -->
+                <circle cx="86" cy="89" r="4" fill="#9926f0" opacity=".5"/>
+                <circle cx="86" cy="109" r="4" fill="#9926f0" opacity=".5"/>
+                <!-- Input text lines -->
+                <rect x="96" y="86" width="80" height="6" rx="3" fill="#2d1d6e"/>
+                <rect x="96" y="106" width="80" height="6" rx="3" fill="#2d1d6e"/>
+                <!-- Submit button -->
+                <rect x="85" y="122" width="110" height="18" rx="9" fill="url(#loginGrad)"/>
+                <rect x="110" y="128" width="60" height="6" rx="3" fill="#fff" opacity=".7"/>
+                <defs>
+                  <linearGradient id="loginGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#9926f0"/>
+                    <stop offset="100%" stop-color="#7b2ff7"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Rashid062-glitch/Loginform_project.git" class="btn btn-sm btn-white" target="_blank"><i class="bi bi-github"></i> Code</a>
+              <a href="https://rashid062-glitch.github.io/Loginform_project/" class="btn btn-sm btn-primary" target="_blank">Live <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Login Form</h3>
+            <p class="project-desc">
+              A modern authentication UI featuring form validation, password toggle,
+              responsive layout, and polished micro-interactions throughout.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/Rashid062-glitch/Loginform_project.git" class="link-btn" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+              <a href="https://rashid062-glitch.github.io/Loginform_project/" class="link-btn link-btn--accent" target="_blank"><i class="bi bi-play-circle-fill"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Weather App -->
+        <div class="project-card" data-reveal data-delay="360">
+          <div class="project-thumb project-thumb--weather">
+            <div class="project-thumb-inner">
+              <svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="160" rx="12" fill="#1e1040"/>
+                <!-- Weather card background -->
+                <rect x="30" y="20" width="220" height="120" rx="12" fill="url(#weatherGrad)"/>
+                <!-- City name -->
+                <rect x="50" y="35" width="100" height="8" rx="4" fill="#fff" opacity=".7"/>
+                <!-- Temperature display -->
+                <text x="120" y="80" font-size="36" font-weight="800" fill="#fff" text-anchor="middle">28°</text>
+                <!-- Weather icon (cloud) -->
+                <path d="M80,70 Q75,60 85,55 Q95,50 100,60 Q110,55 115,65 Q120,60 125,70Z" fill="#fff" opacity=".6"/>
+                <!-- Weather description -->
+                <rect x="60" y="100" width="120" height="6" rx="3" fill="#fff" opacity=".4"/>
+                <!-- Weather details -->
+                <rect x="50" y="115" width="35" height="15" rx="6" fill="#fff" opacity=".1"/>
+                <rect x="95" y="115" width="35" height="15" rx="6" fill="#fff" opacity=".1"/>
+                <rect x="140" y="115" width="35" height="15" rx="6" fill="#fff" opacity=".1"/>
+                <defs>
+                  <linearGradient id="weatherGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#7b2ff7"/>
+                    <stop offset="100%" stop-color="#9926f0"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-white" target="_blank"><i class="bi bi-github"></i> Code</a>
+              <a href="#" class="btn btn-sm btn-primary" target="_blank">Live <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Weather App</h3>
+            <p class="project-desc">
+              A clean weather application with real-time data display, city search functionality,
+              and responsive design with beautiful weather visualizations.
+            </p>
+            <div class="project-links">
+              <a href="#" class="link-btn" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+              <a href="#" class="link-btn link-btn--accent" target="_blank"><i class="bi bi-play-circle-fill"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       TESTIMONIALS SECTION
+  ================================================== -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">Social Proof</span>
+        <h2 class="section-title">What People <span class="gradient-text">Say About Me</span></h2>
+        <p class="section-subtitle">
+          Feedback from colleagues, mentors, and clients I've worked with.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card" data-reveal data-delay="0">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">
+              <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" rx="40" fill="#9926f0"/>
+                <text x="40" y="45" font-size="32" font-weight="bold" fill="white" text-anchor="middle">AH</text>
+              </svg>
+            </div>
+            <div>
+              <h4 class="testimonial-name">Ahmad Hassan</h4>
+              <p class="testimonial-role">Frontend Mentor</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Muhammad demonstrates exceptional attention to detail and a strong grasp of modern web technologies. His ability to create responsive, accessible interfaces is impressive for someone at his experience level."
+          </p>
+          <div class="testimonial-rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card" data-reveal data-delay="120">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">
+              <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" rx="40" fill="#7b2ff7"/>
+                <text x="40" y="45" font-size="32" font-weight="bold" fill="white" text-anchor="middle">SA</text>
+              </svg>
+            </div>
+            <div>
+              <h4 class="testimonial-name">Sarah Ahmed</h4>
+              <p class="testimonial-role">Project Collaborator</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Working with Muhammad on our collaborative project was a great experience. He's proactive, quick to learn, and always ready to help his teammates. His code is clean and well-documented."
+          </p>
+          <div class="testimonial-rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card" data-reveal data-delay="240">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">
+              <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" rx="40" fill="#bb6ef5"/>
+                <text x="40" y="45" font-size="32" font-weight="bold" fill="white" text-anchor="middle">FA</text>
+              </svg>
+            </div>
+            <div>
+              <h4 class="testimonial-name">Fatima Ali</h4>
+              <p class="testimonial-role">University Instructor</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Muhammad is one of the most dedicated students I've taught. His portfolio projects showcase excellent problem-solving skills and a deep understanding of frontend development principles. Highly recommended!"
+          </p>
+          <div class="testimonial-rating">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONTACT SECTION
+  ================================================== -->
+  <section id="contact" class="section contact">
+    <!-- Wave top -->
+    <div class="contact-wave-top">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,90 1080,0 1440,40 L1440,0 L0,0 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    <div class="container contact-container">
+      <!-- Left: Info -->
+      <div class="contact-info" data-reveal>
+        <span class="section-eyebrow section-eyebrow--light">Get In Touch</span>
+        <h2 class="section-title contact-title">Let's Build Something <span class="gradient-text-light">Together</span></h2>
+        <p class="contact-desc">
+          I'm open to frontend internship opportunities, freelance collaborations,
+          and interesting projects. Drop me a message and I'll get back to you.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:your-email@example.com" class="contact-link">
+            <div class="contact-link-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span>itainrashiid@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/Rashid062-glitch" class="contact-link">
+            <div class="contact-link-icon"><i class="bi bi-github"></i></div>
+            <div>
+              <strong>GitHub</strong>
+              <span>github.com</span>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/muhammad-rashid-07a3a4402?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="contact-link">
+            <div class="contact-link-icon"><i class="bi bi-linkedin"></i></div>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>linkedin.com</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrap" data-reveal data-delay="150">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name</label>
+            <div class="input-wrap">
+              <i class="bi bi-person-fill input-icon"></i>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Muhammad Rashid" required />
+            </div>
+            <span class="form-error" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <div class="input-wrap">
+              <i class="bi bi-envelope-fill input-icon"></i>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required />
+            </div>
+            <span class="form-error" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <div class="input-wrap input-wrap--textarea">
+              <i class="bi bi-chat-left-text-fill input-icon"></i>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project or opportunity..." rows="5" required></textarea>
+            </div>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="bi bi-send-fill"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="bi bi-check-circle-fill"></i> Message sent! I'll be in touch soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-accent">M</span>Rashid
+        </a>
+        <p class="footer-tagline">Frontend Developer from Tando Jam, Pakistan.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://github.com/Rashid062-glitch" class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/muhammad-rashid-07a3a4402?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:itainrashiid@gmail.com" class="social-icon" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Muhammad Rashid. All rights reserved.</p>
+    </div>
+
+    <!-- Back to top -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
